@@ -1,0 +1,17 @@
+[
+  {
+    "sheet": 1,
+    "components": [
+      "Avatar",
+      "Badge",
+      "Button",
+      "Card",
+      "Dialog",
+      "DropdownMenu",
+      "Input",
+      "ScrollArea",
+      "Separator",
+      "Tabs"
+    ]
+  }
+]

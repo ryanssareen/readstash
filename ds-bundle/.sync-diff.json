@@ -1,0 +1,41 @@
+{
+  "styleChanged": false,
+  "anchorUsed": false,
+  "anchorReason": "not_provided",
+  "keyedBy": "renderHashes",
+  "unchanged": [],
+  "changed": [],
+  "added": [
+    "Avatar",
+    "Badge",
+    "Button",
+    "Card",
+    "Dialog",
+    "DropdownMenu",
+    "Input",
+    "ScrollArea",
+    "Separator",
+    "Tabs"
+  ],
+  "removed": [],
+  "renderChurned": [],
+  "upload": {
+    "any": true,
+    "components": [
+      "Avatar",
+      "Badge",
+      "Button",
+      "Card",
+      "Dialog",
+      "DropdownMenu",
+      "Input",
+      "ScrollArea",
+      "Separator",
+      "Tabs"
+    ],
+    "deletePaths": [],
+    "bundle": true,
+    "styling": true,
+    "aux": true
+  }
+}

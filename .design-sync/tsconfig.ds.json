@@ -1,0 +1,10 @@
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "declaration": true, "emitDeclarationOnly": false, "noEmit": false,
+    "outDir": "../ds-lib", "module": "esnext", "moduleResolution": "bundler",
+    "jsx": "react-jsx", "skipLibCheck": true, "strict": false,
+    "incremental": false, "composite": false
+  },
+  "include": ["../src/components/ui", "../src/lib"]
+}
